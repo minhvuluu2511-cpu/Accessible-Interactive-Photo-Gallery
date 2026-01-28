@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabFocus()">
+
+<h1>Interactive Photo Gallery</h1>
+<h2>Hover or focus on an image</h2>
+
+<div id="image">
+    Hover over an image below to display here.
+</div>
+
+<div class="gallery">
+    <img src="images/img1.jpg" alt="Mountain landscape"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img src="images/img2.jpg" alt="Beach with blue ocean"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img src="images/img3.jpg" alt="City skyline at night"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img src="images/img4.jpg" alt="Forest with sunlight"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img src="images/img5.jpg" alt="Desert sand dunes"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+
+    <img src="images/img6.jpg" alt="Snowy mountain peak"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
